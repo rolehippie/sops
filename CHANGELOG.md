@@ -1,5 +1,56 @@
 # Changelog
 
+## [2.12.0](https://github.com/rolehippie/sops/compare/v2.11.0...v2.12.0) (2026-12-07)
+
+* automated release update [skip ci] ([3a17451](https://github.com/rolehippie/sops/commit/3a174513cd2a3563e0fdc9953f34f943d6160375))
+* automated release update [skip ci] ([cae781f](https://github.com/rolehippie/sops/commit/cae781fcb9fb8a35f6ba4cc2b5be37ab93272646))
+* automated release update [skip ci] ([e851fda](https://github.com/rolehippie/sops/commit/e851fdabfd8d752fe08329fbf836a8566ab26796))
+* automated release update [skip ci] ([bcc7300](https://github.com/rolehippie/sops/commit/bcc73001df0a4e9cd5dc1349a8cc5165649dc888))
+* automated release update [skip ci] ([fc82aca](https://github.com/rolehippie/sops/commit/fc82aca78846c47d68b21e79bb0e992e9bc4bc6c))
+* automated release update [skip ci] ([c3cfbf4](https://github.com/rolehippie/sops/commit/c3cfbf444fda6b7387f3e05d81873416ce8ba52c))
+* automated release update [skip ci] ([399e321](https://github.com/rolehippie/sops/commit/399e3216a0889a817bcc42198040f4ece57eb6b4))
+* automated release update [skip ci] ([96aac35](https://github.com/rolehippie/sops/commit/96aac35318c2f6c8261b70462c15c5e241d6fd35))
+* automated release update [skip ci] ([8ba1b8d](https://github.com/rolehippie/sops/commit/8ba1b8d0a764882a2ddff08b487dd8057354a05f))
+* automated release update [skip ci] ([99d523f](https://github.com/rolehippie/sops/commit/99d523f4394929a5b33f9dccbc93d3abab5c5e30))
+* automated release update [skip ci] ([94daae0](https://github.com/rolehippie/sops/commit/94daae03922331108327ddb8f6270d880de3bf1a))
+
+### Features
+
+* extend arch detection list to all available values ([0d2e986](https://github.com/rolehippie/sops/commit/0d2e986092be8e8932308d5f100cccd1cd6b61d8))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.21.4 ([#74](https://github.com/rolehippie/sops/issues/74)) ([6afa17c](https://github.com/rolehippie/sops/commit/6afa17c35ea4220bd761d0ab3ffdd8afdb0acc34))
+* **mise:** update dependency pipx:ansible-core to v2.21.5 ([#82](https://github.com/rolehippie/sops/issues/82)) ([0c5dcaf](https://github.com/rolehippie/sops/commit/0c5dcaf5c35a01dc15241d0fccf167398153e600))
+* **mise:** update dependency pipx:ansible-core to v2.22.0 ([#91](https://github.com/rolehippie/sops/issues/91)) ([08be07a](https://github.com/rolehippie/sops/commit/08be07a58d6ba2450343db91bf6fe4210c5576f5))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#101](https://github.com/rolehippie/sops/issues/101)) ([38c1911](https://github.com/rolehippie/sops/commit/38c19119fa50cb282ceea39c6ba81ffbc9608741))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.2 ([#76](https://github.com/rolehippie/sops/issues/76)) ([611e845](https://github.com/rolehippie/sops/commit/611e845b8b58e8c4837fe66f3834cef677601131))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.3 ([#83](https://github.com/rolehippie/sops/issues/83)) ([3fa21ef](https://github.com/rolehippie/sops/commit/3fa21efd270ba08de3ab3ac6fbdca4a208e8e27a))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.4 ([#95](https://github.com/rolehippie/sops/issues/95)) ([d087c5a](https://github.com/rolehippie/sops/commit/d087c5aaa3a8a90a8ecafb5a834c109adc26a98e))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#97](https://github.com/rolehippie/sops/issues/97)) ([c1e6114](https://github.com/rolehippie/sops/commit/c1e6114995b685136e5cf2a36b87a3f04091be4c))
+* **mise:** update dependency pipx:ansible-lint to v26.10.0 ([#84](https://github.com/rolehippie/sops/issues/84)) ([13b5fd8](https://github.com/rolehippie/sops/commit/13b5fd84f243e7d6c72cdf1bf4ec6913664a77fc))
+* **mise:** update dependency pipx:ansible-lint to v26.10.1 ([#86](https://github.com/rolehippie/sops/issues/86)) ([695fc91](https://github.com/rolehippie/sops/commit/695fc919deb3617d0757479b26126a4a2d69f67a))
+* **mise:** update dependency pipx:ansible-lint to v26.11.0 ([#93](https://github.com/rolehippie/sops/issues/93)) ([ef8cdc4](https://github.com/rolehippie/sops/commit/ef8cdc45c60b940cff9536cf0f9a53bdebe67524))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#98](https://github.com/rolehippie/sops/issues/98)) ([c3d876d](https://github.com/rolehippie/sops/commit/c3d876d3eaf905e9d485a30606097e91f533b256))
+* **mise:** update dependency pipx:ansible-lint to v26.9.0 ([#77](https://github.com/rolehippie/sops/issues/77)) ([d1f432d](https://github.com/rolehippie/sops/commit/d1f432d3337761f5a6462b6e5955af2a8297e0ee))
+* **mise:** update dependency pipx:molecule to v26.10.0 ([#85](https://github.com/rolehippie/sops/issues/85)) ([5043952](https://github.com/rolehippie/sops/commit/50439525c9ef76618e16add87854d2485528c3d1))
+* **mise:** update dependency pipx:molecule to v26.11.0 ([#94](https://github.com/rolehippie/sops/issues/94)) ([f94e2c4](https://github.com/rolehippie/sops/commit/f94e2c4452e218253465c580a5c555db5064fe73))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#99](https://github.com/rolehippie/sops/issues/99)) ([326c872](https://github.com/rolehippie/sops/commit/326c872a604f220314253e1e7972e2377e5902e3))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#103](https://github.com/rolehippie/sops/issues/103)) ([8722a21](https://github.com/rolehippie/sops/commit/8722a2119cdd126398f66d917f6713a4e43fe707))
+* **mise:** update dependency pipx:molecule to v26.9.0 ([#78](https://github.com/rolehippie/sops/issues/78)) ([896bcdc](https://github.com/rolehippie/sops/commit/896bcdc524d3079ca90f8ad2b0396a98fc9ca375))
+* **mise:** update dependency prek to v0.5.10 ([#92](https://github.com/rolehippie/sops/issues/92)) ([23ec5af](https://github.com/rolehippie/sops/commit/23ec5af4c1bc007c80b955306d562324cc64a09d))
+* **mise:** update dependency prek to v0.5.11 ([#96](https://github.com/rolehippie/sops/issues/96)) ([0f204c1](https://github.com/rolehippie/sops/commit/0f204c15f98c0faf375f68a914c0a2381d14fbf8))
+* **mise:** update dependency prek to v0.5.12 ([#100](https://github.com/rolehippie/sops/issues/100)) ([dd8f8c1](https://github.com/rolehippie/sops/commit/dd8f8c15d7c8e1027aba94e3fb168e168ea6a883))
+* **mise:** update dependency prek to v0.5.3 ([#75](https://github.com/rolehippie/sops/issues/75)) ([3ced834](https://github.com/rolehippie/sops/commit/3ced83423ce0dae5ba42d8bdac4131297b85f772))
+* **mise:** update dependency prek to v0.5.4 ([#79](https://github.com/rolehippie/sops/issues/79)) ([bcde2d6](https://github.com/rolehippie/sops/commit/bcde2d643775a8de60d95017a275270c72c1654e))
+* **mise:** update dependency prek to v0.5.5 ([#81](https://github.com/rolehippie/sops/issues/81)) ([084932a](https://github.com/rolehippie/sops/commit/084932aab45534cdfebab4456114825f4c5103ac))
+* **mise:** update dependency prek to v0.5.6 ([#87](https://github.com/rolehippie/sops/issues/87)) ([58ccf4a](https://github.com/rolehippie/sops/commit/58ccf4aa86a719e137abbab1f557825b2478b222))
+* **mise:** update dependency prek to v0.5.7 ([#88](https://github.com/rolehippie/sops/issues/88)) ([44df52b](https://github.com/rolehippie/sops/commit/44df52bfa37b22a1f36191f3ef668fa41009e904))
+* **mise:** update dependency prek to v0.5.9 ([#90](https://github.com/rolehippie/sops/issues/90)) ([74b31e3](https://github.com/rolehippie/sops/commit/74b31e3276426814e1f620e6c8e40a4b340b6d58))
+* **mise:** update dependency prek to v0.6.0 ([#102](https://github.com/rolehippie/sops/issues/102)) ([0aa64fa](https://github.com/rolehippie/sops/commit/0aa64faf9a484f4c5a05a77b13ad0bfc10f4ccb7))
+* **mise:** update dependency prek to v0.6.1 ([#104](https://github.com/rolehippie/sops/issues/104)) ([978d515](https://github.com/rolehippie/sops/commit/978d5151866ec27d5d43516ecd72e9d5581dc188))
+* **mise:** update node.js to v26 ([#89](https://github.com/rolehippie/sops/issues/89)) ([e9f3f74](https://github.com/rolehippie/sops/commit/e9f3f74752280d915e77dad68164b3e87375ea59))
+
 ## [2.11.0](https://github.com/rolehippie/sops/compare/v2.10.1...v2.11.0) (2026-09-07)
 
 ### Features
